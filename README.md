@@ -26,5 +26,6 @@ Konya Teknik Üniversitesi (KTÜN) **Yazılım Mühendisliği** öğrencisiyim. 
 
 ### 📫 İletişim
 
+- **LinkedIn:** [linkedin.com/in/ali-mert-ak-60b726357](https://www.linkedin.com/in/ali-mert-ak-60b726357/)
 - **GitHub:** [github.com/merts33](https://github.com/merts33)
 - **E-posta:** alimertak015@gmail.com
